@@ -1,27 +1,126 @@
-# 嗨，我是小欣 👋
+<div align="center">
 
-我在 **AI、艺术和创意技术** 的交界处做东西。我喜欢生成式 AI、创意工具、交互体验，还喜欢研究怎么把重复的工作流自动化掉！
+<!-- Cozy Creative Desktop Hero -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-desk-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-desk-light.svg" />
+  <img alt="Xiaoxin Creative Desktop Studio" src="./assets/hero-desk-light.svg" width="100%" />
+</picture>
 
-本科在湖北美术学院学影像媒体艺术，研究生去了伦敦艺术大学，方向是创意产业里的人工智能与数据分析。
+<br/><br/>
 
-## 做过的一些项目
+<!-- 3D Contribution Garden (Auto-updated daily via GitHub Actions) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-3d-light.svg" />
+  <img alt="3D Contribution Garden" src="./assets/contrib-3d-light.svg" width="100%" />
+</picture>
 
-**AI 模拟面试器** · [ai-mock-interview](https://github.com/littlexx15/ai-mock-interview)
+</div>
 
-上传简历和职位描述，它会针对性地出题、追问、复盘，最后导出完整面试日志。
+<br/>
 
-**英语习语接龙 · Idiomix** · [GitHub](https://github.com/littlexx15/Idiomix)
+### 🎨 AI 创意实验
 
-一个终端里的对话小游戏，用英语习语接龙来练词汇，带计分和反馈。
+<div align="center">
+  <a href="https://github.com/littlexx15/MetaTone-Lab">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/MetaTone-Lab-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/MetaTone-Lab-light.svg" />
+      <img alt="MetaTone Lab" src="./assets/cards/MetaTone-Lab-light.svg" width="32%" />
+    </picture>
+  </a>
+  <a href="https://github.com/littlexx15/ai-mock-interview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/ai-mock-interview-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/ai-mock-interview-light.svg" />
+      <img alt="AI Mock Interview" src="./assets/cards/ai-mock-interview-light.svg" width="32%" />
+    </picture>
+  </a>
+  <a href="https://github.com/littlexx15/Idiomix">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/Idiomix-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/Idiomix-light.svg" />
+      <img alt="Idiomix" src="./assets/cards/Idiomix-light.svg" width="32%" />
+    </picture>
+  </a>
+</div>
 
-**绘画转音乐实验室 · MetaTone Lab** · [GitHub](https://github.com/littlexx15/MetaTone-Lab)
+<br/>
 
-随手画点什么，系统把视觉特征变成歌词和完整音乐。一个关于"看见声音"的交互实验。
+### 🎬 视频与效率自动化
 
-## 最近在折腾
+<div align="center">
+  <a href="https://github.com/littlexx15/fruit-fastcut">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fruit-fastcut-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/fruit-fastcut-light.svg" />
+      <img alt="Fruit FastCut" src="./assets/cards/fruit-fastcut-light.svg" width="32%" />
+    </picture>
+  </a>
+  <a href="https://github.com/littlexx15/sound-dock">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/sound-dock-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/sound-dock-light.svg" />
+      <img alt="Sound Dock" src="./assets/cards/sound-dock-light.svg" width="32%" />
+    </picture>
+  </a>
+  <a href="https://github.com/littlexx15/prompt-pocket">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/prompt-pocket-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/prompt-pocket-light.svg" />
+      <img alt="Prompt Pocket" src="./assets/cards/prompt-pocket-light.svg" width="32%" />
+    </picture>
+  </a>
+</div>
 
-生成式 AI、创意编程、计算机视觉、影像工具，以及一切能让重复劳动更轻松的东西。
+<br/>
 
----
+### 🐾 桌面陪伴小物件
 
-作品集：[littlexx15.github.io](https://littlexx15.github.io/) · GitHub：[littlexx15](https://github.com/littlexx15)
+<div align="center">
+  <a href="https://github.com/littlexx15/mochimochi-cat">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mochimochi-cat-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/mochimochi-cat-light.svg" />
+      <img alt="MochiMochi Cat" src="./assets/cards/mochimochi-cat-light.svg" width="32%" />
+    </picture>
+  </a>
+  <a href="https://github.com/littlexx15/wallcal">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/wallcal-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/wallcal-light.svg" />
+      <img alt="WallCal" src="./assets/cards/wallcal-light.svg" width="32%" />
+    </picture>
+  </a>
+  <a href="https://github.com/littlexx15/amu-desktop-companion">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/amu-desktop-companion-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/amu-desktop-companion-light.svg" />
+      <img alt="Amu Desktop Companion" src="./assets/cards/amu-desktop-companion-light.svg" width="32%" />
+    </picture>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+
+<!-- Cozy Desk Toolkit Dock -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/desk-dock-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/desk-dock-light.svg" />
+  <img alt="Creative Toolkit Dock" src="./assets/desk-dock-light.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
+<a href="https://littlexx15.github.io/">
+  <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-littlexx15.github.io-FF8C7A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://github.com/littlexx15?tab=repositories">
+  <img alt="All Repositories" src="https://img.shields.io/badge/All_Repositories-26_Projects-56CCB8?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>

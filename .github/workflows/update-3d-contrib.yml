@@ -1,0 +1,39 @@
+name: Update 3D Contribution Garden
+
+on:
+  schedule:
+    # Run daily at 00:30 UTC (08:30 Beijing Time)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-garden:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate 3D Contribution Garden SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/generate_3d_contrib.py --user littlexx15 --out-dir assets
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contrib-3d-light.svg assets/contrib-3d-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update 3D contribution garden"
+            git push
+          else
+            echo "No changes to commit."
+          fi

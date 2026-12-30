@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="140" viewBox="0 0 284 140" role="img" aria-label="AI Mock Interview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#231F2E"/>
+      <stop offset="100%" stop-color="#2A2438"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="282" height="138" rx="16" fill="url(#bg)" stroke="#39324B" stroke-width="1.4"/>
+
+  <!-- Icon badge -->
+  <g transform="translate(14, 16)">
+    <rect x="0" y="0" width="32" height="32" rx="10" fill="#2D2642"/>
+    <rect x="11" y="7" width="10" height="14" rx="5" fill="none" stroke="#A78BFA" stroke-width="2"/><path d="M8 17 C8 22 12 24.5 16 24.5 C20 24.5 24 22 24 17" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round"/><line x1="16" y1="24.5" x2="16" y2="27.5" stroke="#A78BFA" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <text x="56" y="30" fill="#FBF6F0" font-size="14" font-weight="750">AI Mock Interview</text>
+  <text x="56" y="45" fill="#A78BFA" font-size="10.8" font-weight="600">AI 模拟面试器</text>
+
+  <!-- Corner arrow -->
+  <text x="266" y="28" fill="#8E84A3" font-size="13" text-anchor="end">↗</text>
+
+  <!-- Description -->
+  <text x="16" y="74" fill="#BEB5CE" font-size="11.8">上传简历与 JD，针对性出题、</text>
+  <text x="16" y="92" fill="#BEB5CE" font-size="11.8">追问与复盘，导出完整面试日志</text>
+
+  <!-- Footer pill -->
+  <g transform="translate(16, 108)">
+    <circle cx="5" cy="8" r="4" fill="#5B9BD5"/>
+    <text x="15" y="11.5" fill="#8E84A3" font-size="10.8" font-weight="600">Python</text>
+    <text x="250" y="11.5" fill="#8E84A3" font-size="10" text-anchor="end" opacity="0.85">ai-mock-interview</text>
+  </g>
+</svg>

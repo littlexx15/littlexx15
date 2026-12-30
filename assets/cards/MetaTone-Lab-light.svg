@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="140" viewBox="0 0 284 140" role="img" aria-label="MetaTone Lab">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFFBF6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="282" height="138" rx="16" fill="url(#bg)" stroke="#EFE1D1" stroke-width="1.4"/>
+
+  <!-- Icon badge -->
+  <g transform="translate(14, 16)">
+    <rect x="0" y="0" width="32" height="32" rx="10" fill="#FFF1ED"/>
+    <path d="M12 22 L12 11 L22 9 L22 19" fill="none" stroke="#FF8C7A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="22.5" r="2.8" fill="#FF8C7A"/><circle cx="19.5" cy="19.5" r="2.8" fill="#FFB86C"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <text x="56" y="30" fill="#2D2838" font-size="14" font-weight="750">MetaTone Lab</text>
+  <text x="56" y="45" fill="#FF8C7A" font-size="10.8" font-weight="600">绘画转音乐实验室</text>
+
+  <!-- Corner arrow -->
+  <text x="266" y="28" fill="#8F85A0" font-size="13" text-anchor="end">↗</text>
+
+  <!-- Description -->
+  <text x="16" y="74" fill="#645C73" font-size="11.8">随手画点什么，把视觉特征转化</text>
+  <text x="16" y="92" fill="#645C73" font-size="11.8">为歌词与完整音乐，看见声音</text>
+
+  <!-- Footer pill -->
+  <g transform="translate(16, 108)">
+    <circle cx="5" cy="8" r="4" fill="#5B9BD5"/>
+    <text x="15" y="11.5" fill="#8F85A0" font-size="10.8" font-weight="600">Python</text>
+    <text x="250" y="11.5" fill="#8F85A0" font-size="10" text-anchor="end" opacity="0.85">MetaTone-Lab</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="140" viewBox="0 0 284 140" role="img" aria-label="Idiomix">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#231F2E"/>
+      <stop offset="100%" stop-color="#2A2438"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="282" height="138" rx="16" fill="url(#bg)" stroke="#39324B" stroke-width="1.4"/>
+
+  <!-- Icon badge -->
+  <g transform="translate(14, 16)">
+    <rect x="0" y="0" width="32" height="32" rx="10" fill="#203838"/>
+    <rect x="7" y="8" width="18" height="14" rx="4" fill="none" stroke="#56CCB8" stroke-width="2"/><path d="M11 22 L9 26 L15 22" fill="#56CCB8"/><line x1="11" y1="13.5" x2="21" y2="13.5" stroke="#56CCB8" stroke-width="1.8" stroke-linecap="round"/><line x1="11" y1="17.5" x2="17" y2="17.5" stroke="#56CCB8" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <text x="56" y="30" fill="#FBF6F0" font-size="14" font-weight="750">Idiomix</text>
+  <text x="56" y="45" fill="#56CCB8" font-size="10.8" font-weight="600">英语习语接龙小游戏</text>
+
+  <!-- Corner arrow -->
+  <text x="266" y="28" fill="#8E84A3" font-size="13" text-anchor="end">↗</text>
+
+  <!-- Description -->
+  <text x="16" y="74" fill="#BEB5CE" font-size="11.8">终端里的趣味英语对话机器人，</text>
+  <text x="16" y="92" fill="#BEB5CE" font-size="11.8">用习语接龙练词汇，带计分反馈</text>
+
+  <!-- Footer pill -->
+  <g transform="translate(16, 108)">
+    <circle cx="5" cy="8" r="4" fill="#5B9BD5"/>
+    <text x="15" y="11.5" fill="#8E84A3" font-size="10.8" font-weight="600">Python</text>
+    <text x="250" y="11.5" fill="#8E84A3" font-size="10" text-anchor="end" opacity="0.85">Idiomix</text>
+  </g>
+</svg>

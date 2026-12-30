@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="140" viewBox="0 0 284 140" role="img" aria-label="Fruit FastCut">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFFBF6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="282" height="138" rx="16" fill="url(#bg)" stroke="#EFE1D1" stroke-width="1.4"/>
+
+  <!-- Icon badge -->
+  <g transform="translate(14, 16)">
+    <rect x="0" y="0" width="32" height="32" rx="10" fill="#FFF4E6"/>
+    <rect x="7" y="10" width="18" height="14" rx="3.5" fill="none" stroke="#FFB067" stroke-width="2"/><line x1="7" y1="14.5" x2="25" y2="14.5" stroke="#FFB067" stroke-width="1.8"/><path d="M11 10 L13.5 14.5 M17 10 L19.5 14.5" stroke="#FFB067" stroke-width="1.8"/><polygon points="14,17 14,22 19,19.5" fill="#FFB067"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <text x="56" y="30" fill="#2D2838" font-size="14" font-weight="750">Fruit FastCut</text>
+  <text x="56" y="45" fill="#FFB067" font-size="10.8" font-weight="600">智能视频快切混剪</text>
+
+  <!-- Corner arrow -->
+  <text x="266" y="28" fill="#8F85A0" font-size="13" text-anchor="end">↗</text>
+
+  <!-- Description -->
+  <text x="16" y="74" fill="#645C73" font-size="11.8">人脸裁切、横竖屏自适应与批量</text>
+  <text x="16" y="92" fill="#645C73" font-size="11.8">选镜去重，解放重复剪辑工作流</text>
+
+  <!-- Footer pill -->
+  <g transform="translate(16, 108)">
+    <circle cx="5" cy="8" r="4" fill="#5B9BD5"/>
+    <text x="15" y="11.5" fill="#8F85A0" font-size="10.8" font-weight="600">Python</text>
+    <text x="250" y="11.5" fill="#8F85A0" font-size="10" text-anchor="end" opacity="0.85">fruit-fastcut</text>
+  </g>
+</svg>

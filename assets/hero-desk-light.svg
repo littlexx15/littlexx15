@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Xiaoxin Creative Desktop Header">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FFF5EC"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF8C73"/>
+      <stop offset="50%" stop-color="#FFB86C"/>
+      <stop offset="100%" stop-color="#56CCB8"/>
+    </linearGradient>
+    <pattern id="heroDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#EBDCCB" opacity="0.7"/>
+    </pattern>
+    <clipPath id="winClip">
+      <rect x="1" y="1" width="878" height="258" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .pulse-dot {
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .eq1 { transform-origin: 670px 146px; animation: eq 1.4s ease-in-out infinite; }
+    .eq2 { transform-origin: 682px 146px; animation: eq 1.1s ease-in-out 0.2s infinite; }
+    .eq3 { transform-origin: 694px 146px; animation: eq 1.6s ease-in-out 0.1s infinite; }
+    .eq4 { transform-origin: 706px 146px; animation: eq 1.25s ease-in-out 0.35s infinite; }
+    .eq5 { transform-origin: 718px 146px; animation: eq 1.5s ease-in-out 0.15s infinite; }
+    .eq6 { transform-origin: 730px 146px; animation: eq 1.15s ease-in-out 0.4s infinite; }
+    @keyframes eq {
+      0%, 100% { transform: scaleY(0.45); }
+      50% { transform: scaleY(1.15); }
+    }
+    .cat-eyes {
+      transform-origin: 785px 175px;
+      animation: blink 4.4s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 45%, 49%, 100% { transform: scaleY(1); }
+      47% { transform: scaleY(0.1); }
+    }
+    .float-a {
+      animation: floatA 3.2s ease-in-out infinite;
+    }
+    .float-b {
+      animation: floatA 3.8s ease-in-out 0.8s infinite;
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+  </style>
+
+  <!-- Window Frame -->
+  <g clip-path="url(#winClip)">
+    <rect x="0" y="0" width="880" height="260" fill="url(#heroBg)"/>
+    <rect x="0" y="0" width="880" height="260" fill="url(#heroDots)"/>
+
+    <!-- Soft ambient pastel blobs -->
+    <circle cx="775" cy="95" r="88" fill="#FFB7A5" opacity="0.16"/>
+    <circle cx="655" cy="215" r="72" fill="#7DE2D1" opacity="0.18"/>
+
+    <!-- Top macOS-style studio bar -->
+    <rect x="0" y="0" width="880" height="38" fill="#FAF1E6"/>
+    <line x1="0" y1="38" x2="880" y2="38" stroke="#EFE1D1" stroke-width="1"/>
+    <circle cx="24" cy="19" r="5.5" fill="#FF8C7A"/>
+    <circle cx="42" cy="19" r="5.5" fill="#FFD166"/>
+    <circle cx="60" cy="19" r="5.5" fill="#6EDBC3"/>
+    <text x="82" y="23" class="mono" fill="#8F85A0" font-size="11.5" font-weight="600">littlexx15 — creative-desk.studio</text>
+
+    <!-- Left Content -->
+    <g transform="translate(36, 76)">
+      <!-- Greeting -->
+      <text x="0" y="18" fill="#2D2838" font-size="27" font-weight="800" letter-spacing="-0.3">嗨，我是小欣</text>
+
+      <!-- Tagline -->
+      <text x="0" y="48" fill="#2D2838" font-size="14.5" font-weight="700">AI × Art × Creative Technology</text>
+
+      <!-- Bio lines -->
+      <text x="0" y="75" fill="#645C73" font-size="13">在 AI、艺术与创意技术的交界处做有趣的小东西，</text>
+      <text x="0" y="96" fill="#645C73" font-size="13">喜欢生成式 AI、创意工具、交互体验，以及把重复工作流自动化。</text>
+
+      <!-- Academic & Background Pills -->
+      <g transform="translate(0, 120)">
+        <rect x="0" y="0" width="206" height="30" rx="15" fill="#FFF0EA"/>
+        <circle cx="16" cy="15" r="4" fill="#FF8C73"/>
+        <text x="27" y="19" fill="#C95E47" font-size="11.5" font-weight="600">湖北美术学院 影像媒体艺术</text>
+
+        <rect x="218" y="0" width="250" height="30" rx="15" fill="#E9F8F5"/>
+        <circle cx="234" cy="15" r="4" fill="#4ECDC4"/>
+        <text x="245" y="19" fill="#2A8577" font-size="11.5" font-weight="600">伦敦艺术大学 UAL AI &amp; Data Analytics</text>
+      </g>
+    </g>
+
+    <!-- Right Cozy Desktop Vignette -->
+    <g>
+      <!-- Desk surface line -->
+      <line x1="600" y1="214" x2="846" y2="214" stroke="#EFE1D1" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Floating sticky note (WallCal nod) -->
+      <g transform="translate(576, 62) rotate(-7)">
+        <g class="float-b">
+          <rect x="0" y="0" width="46" height="46" rx="8" fill="#FFF3C4" stroke="#F2D57E" stroke-width="1.2"/>
+          <rect x="0" y="0" width="46" height="12" rx="6" fill="#FF8C73" opacity="0.85"/>
+          <text x="23" y="31" fill="#2D2838" font-size="15" font-weight="800" text-anchor="middle">AI</text>
+          <text x="23" y="42" fill="#645C73" font-size="7.5" font-weight="600" text-anchor="middle">STUDIO</text>
+        </g>
+      </g>
+
+      <!-- Floating musical note / sparkle (MetaTone nod) -->
+      <g transform="translate(788, 60)">
+        <g class="float-a">
+          <circle cx="15" cy="15" r="15" fill="#FFFFFF" stroke="#EEDFD0" stroke-width="1.2"/>
+          <path d="M12.5 20 L12.5 11 L20.5 9.5 L20.5 18" fill="none" stroke="#FF8C73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="10.5" cy="20.5" r="2.3" fill="#FF8C73"/>
+          <circle cx="18.5" cy="18.5" r="2.3" fill="#56CCB8"/>
+        </g>
+      </g>
+
+      <!-- Cozy Pastel Desktop Monitor -->
+      <g>
+        <!-- Stand -->
+        <rect x="690" y="190" width="20" height="18" rx="3" fill="#D8C9BA"/>
+        <rect x="674" y="206" width="52" height="7" rx="3.5" fill="#D8C9BA"/>
+        <!-- Frame -->
+        <rect x="634" y="88" width="132" height="104" rx="14" fill="#3A3447"/>
+        <!-- Screen -->
+        <rect x="642" y="96" width="116" height="84" rx="8" fill="#FFF9F2"/>
+        <!-- Screen top mini dots -->
+        <circle cx="651" cy="104" r="2.2" fill="#FF8C7A"/>
+        <circle cx="658" cy="104" r="2.2" fill="#FFD166"/>
+        <circle cx="665" cy="104" r="2.2" fill="#6EDBC3"/>
+        <!-- Animated MetaTone Soundwave Equalizer on screen -->
+        <rect class="eq1" x="666" y="124" width="7" height="36" rx="3.5" fill="#FF8C7A"/>
+        <rect class="eq2" x="678" y="118" width="7" height="42" rx="3.5" fill="#FFB86C"/>
+        <rect class="eq3" x="690" y="114" width="7" height="46" rx="3.5" fill="#FFD166"/>
+        <rect class="eq4" x="702" y="120" width="7" height="40" rx="3.5" fill="#6EDBC3"/>
+        <rect class="eq5" x="714" y="116" width="7" height="44" rx="3.5" fill="#7FB5FF"/>
+        <rect class="eq6" x="726" y="126" width="7" height="34" rx="3.5" fill="#B69CFF"/>
+        <!-- Screen bottom label -->
+        <text x="700" y="172" class="mono" fill="#8F85A0" font-size="7.5" text-anchor="middle">MetaTone Lab</text>
+      </g>
+
+      <!-- Cute Mochi Cat sitting next to monitor -->
+      <g transform="translate(785, 182)">
+        <ellipse cx="0" cy="30" rx="28" ry="6" fill="#E6D5C3" opacity="0.55"/>
+        <!-- Tail -->
+        <path d="M22 22 C35 20 38 6 29 4" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+        <path d="M22 22 C35 20 38 6 29 4" fill="none" stroke="#4B4259" stroke-width="1.8" stroke-linecap="round"/>
+        <!-- Ears -->
+        <path d="M-19 -8 L-23 -25 L-7 -15 Z" fill="#FFFFFF" stroke="#4B4259" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M19 -8 L23 -25 L7 -15 Z" fill="#FFFFFF" stroke="#4B4259" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M-17 -11 L-19 -20 L-11 -14.5 Z" fill="#FFB7B2"/>
+        <path d="M17 -11 L19 -20 L11 -14.5 Z" fill="#FFB7B2"/>
+        <!-- Mochi Body -->
+        <path d="M-27 14 C-28 -10 -18 -18 0 -18 C18 -18 28 -10 27 14 C26 25 17 29 0 29 C-17 29 -26 25 -27 14 Z" fill="#FFFFFF" stroke="#4B4259" stroke-width="1.8"/>
+        <!-- Cheeks -->
+        <ellipse cx="-14" cy="6" rx="4.2" ry="2.5" fill="#FFD2CC"/>
+        <ellipse cx="14" cy="6" rx="4.2" ry="2.5" fill="#FFD2CC"/>
+        <!-- Blinking Eyes -->
+        <g class="cat-eyes">
+          <circle cx="-9" cy="0" r="2.6" fill="#4B4259"/>
+          <circle cx="9" cy="0" r="2.6" fill="#4B4259"/>
+          <circle cx="-8.2" cy="-0.8" r="0.8" fill="#FFFFFF"/>
+          <circle cx="9.8" cy="-0.8" r="0.8" fill="#FFFFFF"/>
+        </g>
+        <!-- Cute w mouth -->
+        <path d="M-4 4.5 Q-2 7.5 0 4.5 Q2 7.5 4 4.5" fill="none" stroke="#4B4259" stroke-width="1.5" stroke-linecap="round"/>
+        <!-- Tiny paws -->
+        <ellipse cx="-10" cy="27" rx="5.5" ry="3" fill="#FFFFFF" stroke="#4B4259" stroke-width="1.5"/>
+        <ellipse cx="10" cy="27" rx="5.5" ry="3" fill="#FFFFFF" stroke="#4B4259" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="1" y="1" width="878" height="258" rx="20" fill="none" stroke="#EFE1D1" stroke-width="1.5"/>
+</svg>
