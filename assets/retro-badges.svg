@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 92" width="860" height="92" role="img" aria-label="88x31 复古技术徽章墙">
+  <defs>
+    <style>
+      .mono { font-family: "Courier New", Courier, "PingFang SC", monospace; font-size: 11.5px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="860" height="92" fill="#ffffff" />
+  <rect x="0" y="0" width="14" height="92" fill="#0047ff" />
+  <rect x="846" y="0" width="14" height="92" fill="#0047ff" />
+
+  <!-- Row 1 (6 classic 88x31-style beveled badges) -->
+  <g transform="translate(55, 12)">
+    <g transform="translate(0,0)">
+      <rect width="118" height="31" fill="#002266" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#ffff00">ComfyUI</text>
+    </g>
+    <g transform="translate(126,0)">
+      <rect width="118" height="31" fill="#cc0000" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#ffffff">LoRA 训练</text>
+    </g>
+    <g transform="translate(252,0)">
+      <rect width="118" height="31" fill="#c0c0c0" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#000080">Python</text>
+    </g>
+    <g transform="translate(378,0)">
+      <rect width="118" height="31" fill="#111111" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#00ff66">FFmpeg</text>
+    </g>
+    <g transform="translate(504,0)">
+      <rect width="118" height="31" fill="#0047ff" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#ffffff">MCP Server</text>
+    </g>
+    <g transform="translate(630,0)">
+      <rect width="120" height="31" fill="#4b0082" /><path d="M0 31V0H120" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M120 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="60" y="20" text-anchor="middle" class="mono" fill="#ffccff">Stable Diffusion</text>
+    </g>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(55, 50)">
+    <g transform="translate(0,0)">
+      <rect width="118" height="31" fill="#ffcc00" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#111111">可灵 / 即梦</text>
+    </g>
+    <g transform="translate(126,0)">
+      <rect width="118" height="31" fill="#006666" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#ccffff">Unity VR</text>
+    </g>
+    <g transform="translate(252,0)">
+      <rect width="118" height="31" fill="#c0c0c0" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#000080">Streamlit</text>
+    </g>
+    <g transform="translate(378,0)">
+      <rect width="118" height="31" fill="#002266" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#ffff00">DaVinci</text>
+    </g>
+    <g transform="translate(504,0)">
+      <rect width="118" height="31" fill="#cc0000" /><path d="M0 31V0H118" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M118 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="59" y="20" text-anchor="middle" class="mono" fill="#ffffff">Premiere Pro</text>
+    </g>
+    <g transform="translate(630,0)">
+      <rect width="120" height="31" fill="#111111" /><path d="M0 31V0H120" fill="none" stroke="#ffffff" stroke-width="2" /><path d="M120 0V31H0" fill="none" stroke="#444444" stroke-width="2" />
+      <text x="60" y="20" text-anchor="middle" class="mono" fill="#00ff66">Electron</text>
+    </g>
+  </g>
+</svg>

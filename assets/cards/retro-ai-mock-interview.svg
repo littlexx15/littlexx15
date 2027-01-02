@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 136" width="280" height="136" role="img" aria-label="AI 模拟面试">
+  <defs>
+    <radialGradient id="dot-ai-mock-interview" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ff99bb" />
+      <stop offset="65%" stop-color="#cc0033" />
+      <stop offset="100%" stop-color="#660011" />
+    </radialGradient>
+    <style>
+      .serif { font-family: "Times New Roman", "Songti SC", "SimSun", Georgia, serif; }
+      .sans { font-family: Tahoma, Verdana, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: "Courier New", Courier, monospace; }
+    </style>
+  </defs>
+
+  <!-- Crisp 90s Double-Bordered White Box -->
+  <rect x="0.5" y="0.5" width="279" height="135" fill="#ffffff" stroke="#666666" stroke-width="1" />
+  <rect x="4.5" y="4.5" width="271" height="127" fill="#ffffff" stroke="#666666" stroke-width="1" />
+
+  <!-- Top Mini Header Strip -->
+  <rect x="5" y="5" width="270" height="22" fill="#eef4ff" />
+  <line x1="5" y1="27" x2="275" y2="27" stroke="#99b8ff" stroke-width="1" />
+  <rect x="11" y="9" width="76" height="14" fill="#cc0000" />
+  <text x="49" y="19.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#ffffff">Python</text>
+  <text x="266" y="19.5" text-anchor="end" class="mono" font-size="9.5" fill="#555555">ai-mock-interview</text>
+
+  <!-- 3D Red Glossy Bullet + Classic #0000EE Underlined Title -->
+  <circle cx="19" cy="49" r="4.5" fill="url(#dot-ai-mock-interview)" />
+  <text x="30" y="54" class="serif" font-size="17" font-weight="700" fill="#0000ee" text-decoration="underline">AI 模拟面试</text>
+
+  <!-- Concise Description -->
+  <text x="16" y="79" class="sans" font-size="12" fill="#222222">岗位定制提问与实时反馈</text>
+
+  <!-- Bottom Classic Bevel Tag + Link Arrow -->
+  <line x1="14" y1="98" x2="266" y2="98" stroke="#d0d0d0" stroke-width="1" stroke-dasharray="3 2" />
+  <rect x="14" y="105" width="108" height="19" fill="#e6e6e6" />
+  <path d="M14 124V105H122" fill="none" stroke="#ffffff" stroke-width="1.5" />
+  <path d="M122 105V124H14" fill="none" stroke="#666666" stroke-width="1.5" />
+  <text x="68" y="118" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#111111">LLM / Streamlit</text>
+  <text x="265" y="118" text-anchor="end" class="serif" font-size="11.5" fill="#0000ee" text-decoration="underline">查看仓库 ↗</text>
+</svg>
